@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <header class="w-full max-w-[1300px] m-auto px-4 lg:px-0">
+        <nav class="w-full max-w-[1300px] m-auto bg-[#F4F5F8] flex flex-col md:flex-row justify-between py-4 md:py-0 md:h-[52px] px-4 md:px-[40px] items-center gap-4 md:gap-0 rounded-[8px] md:rounded-none">
+            <img class="w-[119px] h-[28px]" src="./assets/Logo.png" alt="">
+            <div class="flex flex-col sm:flex-row gap-2 sm:gap-[32px] text-center">
+                <p class="text-[14px] leading-[16px] text-[#757575] font-normal">okoprom@gmail.com</p>
+                <p class="text-[14px] leading-[16px] text-[#757575] font-normal">+7 (800) 707-31-01</p>
+                <p class="text-[14px] leading-[16px] text-[#757575] font-normal">Доставка и оплата</p>
+                <p class="text-[14px] leading-[16px] text-[#757575] font-normal">Гарантия</p>
+            </div>
+        </nav>
+        <div class="flex flex-col lg:flex-row justify-between mt-[28px] gap-4">
+            <div class="flex flex-wrap lg:flex-nowrap gap-[8px] justify-center lg:justify-start">
+                <button class="w-[104px] h-[44px] bg-[#F4F5F8] rounded-[8px] text-[16px] leading-[20px] font-normal">Каталог</button>
+                <button class="w-[200px] h-[44px] bg-[#F4F5F8] rounded-[8px] text-[16px] leading-[20px] font-normal">Наше производство</button>
+                <button class="w-[135px] h-[44px] bg-[#F4F5F8] rounded-[8px] text-[16px] leading-[20px] font-normal">О компании</button>
+                <button class="w-[116px] h-[44px] bg-[#F4F5F8] rounded-[8px] text-[16px] leading-[20px] font-normal">Контакты</button>
+            </div>
+            <div class="flex gap-[8px] justify-center lg:justify-end">
+                <button class="w-[44px] h-[44px] rounded-[8px] bg-[#F4F5F8]"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="w-[44px] h-[44px] rounded-[8px] bg-[#F4F5F8]"><i class="fa-solid fa-cart-shopping"></i></button>
+                <button class="flex-1 sm:flex-none sm:w-[240px] h-[44px] bg-[#202226] rounded-[8px] text-white text-[16px] leading-[20px] px-4">Запросить консультацию</button>
+            </div>
+        </div>
+        <div class="flex flex-col lg:flex-row w-full mt-[30px] bg-[#1E1F21] rounded-[20px] p-6 lg:p-10 gap-8 lg:gap-14">
+            <div class="flex-1">
+                <h2 class="text-3xl sm:text-4xl text-white mb-6 sm:mb-10">Новый зверь <br class="hidden sm:block"> для всех типов кабелей</h2>
+                <div class="w-full lg:max-w-[450px] mb-8 sm:mb-14 text-gray-400">
+                    <div class="flex justify-between py-3 border-b border-[#36383C]">
+                        <span>Диаметр обработки</span>
+                        <span>от 1,5 до 130мм</span>
+                    </div>
+                    <div class="flex justify-between py-3 border-b border-[#36383C]">
+                        <span>Размеры</span>
+                        <span>90*68*120 см</span>
+                    </div>
+                    <div class="flex justify-between py-3 border-b border-[#36383C]">
+                        <span>Мощность</span>
+                        <span>3 кВт 380 B</span>
+                    </div>
+                </div>
+                <div class="text-3xl text-white mb-6 sm:mb-10">209 000 ₽</div>
+                <button class="w-full sm:w-auto bg-white px-8 py-3 rounded-lg font-medium">Подробнее</button>
+            </div>
+            <div class="w-full lg:w-[576px]">
+                <div class="bg-white rounded-xl h-[300px] sm:h-[420px] flex items-center justify-center p-4">
+                    <img src="./assets/4815img_3205-1960-2 1.png" class="max-w-[90%] max-h-full object-contain" alt="Machine">
+                </div>
+                <div class="flex justify-end gap-3 mt-6 sm:mt-10">
+                    <button class="w-11 h-11 bg-white border border-[#E9E9E9] rounded-lg flex items-center justify-center">
+                        <i class="fa-solid fa-angle-left"></i>
+                    </button>
+                    <button class="w-11 h-11 bg-white border border-[#E9E9E9] rounded-lg flex items-center justify-center">
+                        <i class="fa-solid fa-angle-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="w-full max-w-[1300px] m-auto px-4 lg:px-0">
+        <section>
+            <h2 class="text-[32px] sm:text-[40px] leading-[40px] sm:leading-[48px] font-semibold mt-[80px] lg:mt-[120px]">Сепараторы, конвейеры,
+                шнековы<br class="hidden md:block">транспортеры и линии для переработки</h2>
+            <p class="text-[16px] sm:text-[20px] leading-[22px] sm:leading-[24px] text-[#757575] pt-[20px]">Мы на связи всегда и разберемся с любыми
+                вопросами возникшими во время<br class="hidden md:block">эксплуатации нашего оборудования.</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[16px] mt-[40px] sm:mt-[60px]">
+                <img class="w-full object-contain" src="./assets/Карточка категорий.png" alt="">
+                <img class="w-full object-contain" src="./assets/Card 2.png" alt="">
+                <img class="w-full object-contain" src="./assets/Card 3.png" alt="">
+                <img class="w-full object-contain" src="./assets/Card 4.png" alt="">
+                <img class="w-full object-contain" src="./assets/Card 5.png" alt="">
+                <img class="w-full object-contain" src="./assets/Card 6.png" alt="">
+            </div>
+        </section>
+        <section>
+            <h2 class="text-[32px] sm:text-[40px] leading-[40px] sm:leading-[48px] font-semibold mt-[80px] lg:mt-[120px]">Ваша рост – наш интерес, ведь тогда
+                нам<br class="hidden md:block">будет к чему стремиться</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 justify-center mt-[40px] sm:mt-[60px] gap-[32px]">
+                <div class="w-full flex gap-[16px] items-start">
+                    <div class="w-[60px] h-[60px] flex items-center justify-center border border-[#E9E9E9] bg-white rounded-[8px] shrink-0">
+                        <i class="fa-solid fa-headset text-[24px]"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-[20px] leading-[24px] font-medium text-[#1E1F21]">Всегда на связи</h4>
+                        <p class="text-[16px] leading-[22px] font-normal text-[#757575] pt-[8px]">Консультируем при покупке и в дальнейшем при эксплуатации нашего оборудования</p>
+                    </div>
+                </div>
+                <div class="w-full flex gap-[16px] items-start">
+                    <div class="w-[60px] h-[60px] flex items-center justify-center border border-[#E9E9E9] bg-white rounded-[8px] shrink-0">
+                        <i class="fa-solid fa-suitcase text-[24px]"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-[20px] leading-[24px] font-medium text-[#1E1F21]">Опыт в сфере</h4>
+                        <p class="text-[16px] leading-[22px] font-normal text-[#757575] pt-[8px]">Большой опыт в переработке вторсырья позволяет глубоко изучать проблемы и находить лучшие решения</p>
+                    </div>
+                </div>
+                <div class="w-full flex gap-[16px] items-start">
+                    <div class="w-[60px] h-[60px] flex items-center justify-center border border-[#E9E9E9] bg-white rounded-[8px] shrink-0">
+                        <i class="fa-solid fa-gear text-[24px]"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-[20px] leading-[24px] font-medium text-[#1E1F21]">Наличие запчастей</h4>
+                        <p class="text-[16px] leading-[22px] font-normal text-[#757575] pt-[8px]">Преимуществом производства своими силами является замена любых комплектующих и ремонт при поломке</p>
+                    </div>
+                </div>
+                <div class="w-full flex gap-[16px] items-start">
+                    <div class="w-[60px] h-[60px] flex items-center justify-center border border-[#E9E9E9] bg-white rounded-[8px] shrink-0">
+                        <i class="fa-solid fa-truck text-[24px]"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-[20px] leading-[24px] font-medium text-[#1E1F21]">Доставка по всей России</h4>
+                        <p class="text-[16px] leading-[22px] font-normal text-[#757575] pt-[8px]">Отправим товар транспортной компанией или почтовым отправлением (оплата при получении)</p>
+                    </div>
+                </div>
+                <div class="w-full flex gap-[16px] items-start">
+                    <div class="w-[60px] h-[60px] flex items-center justify-center border border-[#E9E9E9] bg-white rounded-[8px] shrink-0">
+                        <i class="fa-solid fa-up-down text-[24px]"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-[20px] leading-[24px] font-medium text-[#1E1F21]">Аренда станков</h4>
+                        <p class="text-[16px] leading-[22px] font-normal text-[#757575] pt-[8px]">Станки можно брать на временное использование с залогом</p>
+                    </div>
+                </div>
+                <div class="w-full flex gap-[16px] items-start">
+                    <div class="w-[60px] h-[60px] flex items-center justify-center border border-[#E9E9E9] bg-white rounded-[8px] shrink-0">
+                        <i class="fa-solid fa-medal text-[24px]"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-[20px] leading-[24px] font-medium text-[#1E1F21]">Гарантия на всё</h4>
+                        <p class="text-[16px] leading-[22px] font-normal text-[#757575] pt-[8px]">Предоставляется гарантия сроком до 1 года со дня приобретения товара</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="mt-[80px] lg:mt-[120px] flex flex-col lg:flex-row gap-[20px]">
+                <div class="w-full lg:w-[592px] h-auto lg:h-[390px] bg-[#F4F5F8] rounded-[16px] pb-10 lg:pb-0">
+                    <h2 class="text-[32px] sm:text-[40px] leading-[40px] sm:leading-[48px] font-medium pt-[40px] px-[20px] sm:px-[40px]">Почему именно мы?</h2>
+                    <p class="text-[16px] leading-[20px] text-[#757575] font-normal pt-[20px] sm:pt-[60px] lg:pt-[102px] px-[20px] sm:px-[40px]">За долгое
+                        время работы в этой области у нас более одной тысячи клиентов в базе в том числе
+                        и представленные выше. В основном это компании по переработке вторсырья.<br><br>
+                        Мы уже прошли тот путь который вам предстоит пройти после приобретения нашей продукции
+                        и лучше подскажем: что вам лучше подойдет, чего надо избегать и как более эффективно
+                        использовать то что есть.</p>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-[16px] w-full lg:flex-1">
+                    <img class="w-full lg:h-full object-contain lg:object-cover" src="./assets/Group 336889.png" alt="">
+                    <img class="w-full lg:h-full object-contain lg:object-cover" src="./assets/Group 336890.png" alt="">
+                    <img class="w-full lg:h-full object-contain lg:object-cover" src="./assets/Group 336893.png" alt="">
+                    <img class="w-full lg:h-full object-contain lg:object-cover" src="./assets/Group 336900.png" alt="">
+                    <img class="w-full lg:h-full object-contain lg:object-cover" src="./assets/Group 336902.png" alt="">
+                    <img class="w-full lg:h-full object-contain lg:object-cover" src="./assets/Group 336901.png" alt="">
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="w-full h-auto lg:h-[404px] bg-[#202226] rounded-[20px] mt-[80px] lg:mt-[120px] p-6 sm:p-10 lg:p-0">
+                <div class="flex flex-col lg:flex-row justify-center gap-10 lg:gap-[137px]">
+                    <div>
+                        <h2 class="text-[32px] sm:text-[40px] leading-[40px] sm:leading-[48px] text-white font-medium lg:pt-[60px] lg:pl-[40px]">Будем рады ответить<br class="hidden sm:block">на все интересующие<br class="hidden sm:block">вопросы</h2>
+                        <p class="text-[16px] leading-[20px] text-[#9F9F9F] font-normal pt-[20px] lg:pl-[40px]">Оставьте заявку и мы вам вскоре позвоним<br class="hidden sm:block">и проконсультируем по всем интересующим вопросам</p>
+                    </div>
+                    <div class="w-full lg:w-[552px] lg:pt-[80px]">
+                        <p class="text-[16px] leading-[20px] text-[#9F9F9F] font-normal">Ваше имя</p>
+                        <hr class="border-2 border-white mt-[10px] sm:mt-[16px]">
+                        <p class="text-[16px] leading-[20px] text-[#9F9F9F] font-normal pt-[24px] sm:pt-[36px]">+7 (___) __ __</p>
+                        <hr class="border-2 border-white mt-[10px] sm:mt-[16px]">
+                        <p class="text-[16px] leading-[20px] text-[#9F9F9F] font-normal pt-[24px] sm:pt-[36px]">E-mail (необязательно)</p>
+                        <hr class="border-2 border-white mt-[10px] sm:mt-[16px]">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="w-full mx-4 sm:mx-auto max-w-[1300px] bg-[#F4F5F8] rounded-[16px] lg:rounded-none px-[20px] sm:px-[40px] pt-[40px] pb-[40px] mt-[80px] lg:mt-[120px] mb-8">
+        <div>
+            <div class="mb-[30px] flex justify-center sm:justify-start">
+                <img class="w-[119px] h-[28px]" src="./assets/Logo.png" alt="Okoprom Logo">
+            </div>
+            <div class="w-full h-[1px] bg-[#E5E7EB] mb-[40px] sm:mb-[50px]"></div>
+            <div class="flex flex-col lg:flex-row justify-between gap-10 lg:gap-0">
+                <div class="w-full lg:w-[450px]">
+                    <p class="text-[18px] sm:text-[20px] leading-[26px] sm:leading-[28px] font-medium text-[#1E1F21] mb-[16px] sm:mb-[24px] text-center sm:text-left">
+                        Тураевское шоссе дом 17, д.<br>Островцы, Раменский район,<br>МО, Россия
+                    </p>
+                    <p class="text-[18px] sm:text-[20px] leading-[26px] sm:leading-[28px] font-medium text-[#1E1F21] mb-[8px] text-center sm:text-left">
+                        +7 (800) 707-31-01
+                    </p>
+                    <p class="text-[18px] sm:text-[20px] leading-[26px] sm:leading-[28px] font-medium text-[#1E1F21] mb-[24px] text-center sm:text-left">
+                        okoprom@gmail.com
+                    </p>
+                    <div class="flex justify-center sm:justify-start gap-[8px] mb-[40px] sm:mb-[60px]">
+                        <button class="flex-1 sm:flex-none bg-[#202226] text-white text-[14px] px-[24px] py-[10px] rounded-[8px] font-medium">Whatsapp</button>
+                        <button class="flex-1 sm:flex-none bg-[#202226] text-white text-[14px] px-[24px] py-[10px] rounded-[8px] font-medium">Telegram</button>
+                    </div>
+                    <div class="flex flex-col sm:flex-row items-center gap-[16px]">
+                        <div class="flex gap-[12px]">
+                            <button class="w-[44px] h-[44px] border border-[#E5E7EB] rounded-[8px] flex items-center justify-center bg-white sm:bg-transparent"><i class="fa-brands fa-instagram text-[20px]"></i></button>
+                            <button class="w-[44px] h-[44px] border border-[#E5E7EB] rounded-[8px] flex items-center justify-center bg-white sm:bg-transparent"><i class="fa-brands fa-youtube text-[20px]"></i></button>
+                        </div>
+                        <p class="text-[14px] leading-[18px] text-[#757575] text-center sm:text-left">Подписывайтесь на нас<br>в социальных сетях</p>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-[300px] text-center sm:text-left">
+                    <h4 class="text-[18px] leading-[22px] font-medium text-[#1E1F21] mb-[20px] sm:mb-[30px]">Наша продукция</h4>
+                    <ul class="flex flex-col gap-[12px] sm:gap-[16px]">
+                        <li><a href="#" class="text-[15px] leading-[20px] text-[#4B4B4B]">Станки для разделки кабеля</a></li>
+                        <li><a href="#" class="text-[15px] leading-[20px] text-[#4B4B4B]">Сепараторы</a></li>
+                        <li><a href="#" class="text-[15px] leading-[20px] text-[#4B4B4B]">Станок для разделки<br class="hidden sm:block">теплообменников</a></li>
+                        <li><a href="#" class="text-[15px] leading-[20px] text-[#4B4B4B]">Разделка радиаторов</a></li>
+                        <li><a href="#" class="text-[15px] leading-[20px] text-[#4B4B4B]">Запасные части</a></li>
+                        <li><a href="#" class="text-[15px] leading-[20px] text-[#4B4B4B]">Другое</a></li>
+                    </ul>
+                </div>
+
+                <div class="w-full lg:w-[300px] text-center sm:text-left">
+                    <h4 class="text-[18px] leading-[22px] font-medium text-[#1E1F21] mb-[20px] sm:mb-[30px]">Информация</h4>
+                    <ul class="flex flex-col gap-[12px] sm:gap-[16px]">
+                        <li><a href="#" class="text-[15px] leading-[20px] text-[#4B4B4B]">Доставка и оплата</a></li>
+                        <li><a href="#" class="text-[15px] leading-[20px] text-[#4B4B4B]">Гарантия</a></li>
+                        <li><a href="#" class="text-[15px] leading-[20px] text-[#4B4B4B]">Служба контроля качества</a></li>
+                        <li><a href="#" class="text-[15px] leading-[20px] text-[#4B4B4B]">Наше производство</a></li>
+                        <li><a href="#" class="text-[15px] leading-[20px] text-[#4B4B4B]">О компании</a></li>
+                        <li><a href="#" class="text-[15px] leading-[20px] text-[#4B4B4B]">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="w-full h-[1px] bg-[#E5E7EB] mt-[40px] sm:mt-[80px] mb-[20px] sm:mb-[30px]"></div>
+
+            <div class="flex flex-col sm:flex-row justify-between items-center gap-4 sm:gap-0">
+                <p class="text-[14px] text-[#757575] text-center sm:text-left">Интернет магазин "Окопром" © 2021 Все права защищены</p>
+                <a href="#" class="text-[14px] text-[#757575]">Политика конфиденциальности</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
